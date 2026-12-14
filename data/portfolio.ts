@@ -1,46 +1,37 @@
 export const portfolio = {
   name: "Oluwadamilola Ajayi",
   role: "Full-Stack Software Developer",
-  headline: "Building thoughtful digital products from interface to infrastructure.",
+  availability: "Open to junior software engineer roles · Available for selected projects",
+  heroEyebrow: "Luton, UK · Open to junior software engineer roles (London / remote)",
+  headline:
+    "I build and ship production web products with React, Next.js, TypeScript, Python and PostgreSQL. Four live products, including a Python data platform, a CRM-enabled operations system and a payments-backed consumer tool.",
+  proof: ["4 live products", "Freelancing since 2024", "Building since 2022", "REST APIs, Stripe, HubSpot, AWS, CI/CD"],
   bio: "My approach starts with understanding the problem before choosing the technology. I study the users, goals, requirements, and constraints, then transform complex ideas into clear, manageable systems. I work iteratively—planning, building, testing, gathering feedback, and improving until the product delivers meaningful value.",
   email: "oluwadamilola.william@gmail.com",
-  location: "United Kingdom · Available remotely",
-  experienceYears: "4+",
+  location: "Luton, UK",
+  workPreference: "London hybrid or remote",
+  buildingSince: "2022",
+  freelancingSince: "2024",
   focus: "Product engineering, CRM integrations, workflow automation, and cross-platform experiences",
   social: { github: "https://github.com/dodomiyake/", linkedin: "https://www.linkedin.com/in/oluwadamilolaxajayi/" },
   cv: "/cv.pdf",
 } as const;
 
 export const expertise = [
-  [
-    "Understand",
-    "I begin by understanding the problem, users, business goals, technical requirements, and constraints.",
-  ],
-  [
-    "Structure",
-    "I turn complex ideas into clear user flows, features, priorities, architecture, and manageable development stages.",
-  ],
-  [
-    "Build",
-    "I develop the most valuable functionality first using clean, reusable, and maintainable code.",
-  ],
-  [
-    "Validate",
-    "I test functionality, usability, accessibility, performance, and assumptions throughout development.",
-  ],
-  [
-    "Improve",
-    "I use feedback, testing results, and real-world usage to refine the product and guide what comes next.",
-  ],
+  ["Understand", "Start with the problem, the users and the constraints before choosing technology."],
+  ["Structure", "Turn the idea into user flows, priorities, architecture and small deliverable stages."],
+  ["Build", "Ship the most valuable functionality first, in clean, maintainable code."],
+  ["Validate", "Test functionality, accessibility and performance throughout, not just at the end."],
+  ["Improve", "Use feedback, test results and real usage to decide what comes next."],
 ] as const;
 
 export const skills = [
-  { group: "Frontend", items: ["TypeScript · Core", "React · Production", "Next.js · Production"] },
-  { group: "Backend", items: ["Node.js · Production", "REST APIs · Production", "Supabase · Production"] },
-  { group: "Mobile", items: ["React Native · Production", "Expo · Production"] },
-  { group: "Data", items: ["PostgreSQL · Production", "Python · Applied", "Data modelling · Core"] },
-  { group: "CRM + automation", items: ["HubSpot CRM · Applied", "API integrations · Production", "Workflow automation · Applied"] },
-  { group: "Cloud + tooling", items: ["Git · Core", "GitHub Actions · Production", "Vercel · Production"] },
+  { group: "Frontend", items: ["TypeScript · Production", "React · Production", "Next.js · Production", "React Native · Applied"] },
+  { group: "Backend", items: ["Python · Applied — Scorecast model and daily data pipeline", "Node.js · Production", "REST APIs · Production"] },
+  { group: "Data", items: ["PostgreSQL · Production", "Supabase · Production", "Data modelling · Core"] },
+  { group: "Cloud + tooling", items: ["AWS · Applied — Amplify, S3", "GitHub Actions · Production", "Vercel · Production", "Git · Core"] },
+  { group: "Quality", items: ["Playwright · Applied — end-to-end tests", "Automated tests · Applied — unit, regression, CI", "Code review · Practice"] },
+  { group: "Integrations", items: ["HubSpot CRM · Applied", "Stripe · Production", "Workflow automation · Applied"] },
 ] as const;
 
 export const projects = [
@@ -54,7 +45,7 @@ export const projects = [
       "Statistical modelling, data pipeline, automated testing, CI/CD, and front-end design",
     stack: ["Python", "NumPy", "SciPy", "scikit-learn", "JavaScript", "GitHub Actions", "Vercel"],
     impact:
-      "A Dixon-Coles model fitted on real results produces predicted scorelines, outcome probabilities and tips priced against bookmaker odds, validated on out-of-sample predictions. A daily GitHub Actions pipeline fetches fixtures, odds and results, rebuilds the site and deploys it automatically.",
+      "A Dixon-Coles model fitted on real results produces predicted scorelines, outcome probabilities and tips priced against bookmaker odds, validated on 2,251 out-of-sample predictions across 12 leagues, with calibration published on the site. A daily GitHub Actions pipeline fetches fixtures, odds and results, rebuilds the site and deploys it automatically.",
     image: "/images/scorecast.png",
     demo: "https://scorecast-lemon.vercel.app/",
     source: "https://github.com/dodomiyake/scorecast",
@@ -84,7 +75,7 @@ export const projects = [
       "Product design, full-stack development, government API integration, payments, data validation, and error handling",
     stack: ["Next.js", "TypeScript", "Supabase", "Stripe", "Zod", "Vercel"],
     impact:
-      "Combines EPC ratings, police street-level crime data, Environment Agency flood warnings, food-hygiene ratings and Companies House records with a true-cost calculator. Each source fails independently so one outage never breaks a report, and paid plans run on Stripe checkout and webhooks.",
+      "Combines five public data sources — EPC ratings, police street-level crime data, Environment Agency flood warnings, food-hygiene ratings and Companies House records — with a true-cost calculator. Each source fails independently so one outage never breaks a report, and paid plans run on Stripe checkout and webhooks.",
     image: "/images/rentcheck.png",
     demo: "https://rentcheck-three.vercel.app/",
     source: "",
@@ -107,9 +98,9 @@ export const projects = [
   {
     id: "05",
     name: "Metheues Clothings",
-    status: "Live preview · E-commerce",
+    status: "In development · E-commerce",
     summary:
-      "A T-shirt-first fashion label's storefront and admin, designed as one system in Figma and built to match it — now live as a preview.",
+      "A T-shirt-first fashion label's storefront and admin, designed as one system in Figma and being built to match it, with a working preview.",
     contribution:
       "Design system, product design, database design, and full-stack engineering",
     stack: ["Next.js 15", "React 19", "TypeScript", "Supabase", "PostgreSQL", "Stripe", "Resend", "Figma"],
@@ -121,25 +112,10 @@ export const projects = [
   },
   {
     id: "06",
-    name: "Ohun",
-    status: "In development · Messaging",
-    summary:
-      "An accessible, private real-time messaging app for friends and family, on web and mobile from one TypeScript codebase.",
-    contribution:
-      "Architecture, monorepo setup, real-time backend, web and mobile clients, and automated testing",
-    stack: ["TypeScript", "React", "Vite (PWA)", "React Native", "Expo", "Express", "Socket.IO", "Zod", "Playwright"],
-    impact:
-      "A monorepo sharing Zod contracts, design tokens and an API client across web and mobile, with lint, type-check, unit and Playwright end-to-end tests on every change.",
-    image: "/images/ohun.png",
-    demo: "",
-    source: "https://github.com/dodomiyake/Ohun",
-  },
-  {
-    id: "07",
     name: "RCCG GLT",
-    status: "Live · Client website",
+    status: "Live client website · Ilford",
     summary:
-      "A responsive website for RCCG God's Love Tabernacle, a UK church, presenting the ministry, service times, programmes and events for members and first-time visitors.",
+      "A responsive website for RCCG God's Love Tabernacle, a church in Barkingside, Ilford, presenting the ministry, service times, programmes and events for members and first-time visitors.",
     contribution:
       "Website design, frontend development, responsive implementation, and content architecture",
     stack: ["Frontend Development", "Responsive Web Design", "Content Architecture"],
@@ -149,21 +125,6 @@ export const projects = [
     demo: "https://www.rccgglt.org/",
     source: "https://github.com/dodomiyake/rccg-Godslovetabernacle",
   },
-  {
-    id: "08",
-    name: "YelpCamp",
-    status: "Earlier project · Demo may take ~30s to wake",
-    summary:
-      "A full-stack campground discovery platform where users can browse, create, update, and review campground listings.",
-    contribution:
-      "Backend development, authentication, CRUD functionality, database integration, and responsive interface development",
-    stack: ["Node.js", "Express", "MongoDB", "Mongoose", "Bootstrap"],
-    impact:
-      "A complete listing platform with user authentication, protected routes, interactive maps, reviews, and full CRUD operations.",
-    image: "/images/yelpcampp.png",
-    demo: "https://yelpcamp-1bu3.onrender.com/",
-    source: "https://github.com/dodomiyake/yelpcamp",
-  },
 ] as const;
 
 export const experience = [
@@ -172,33 +133,11 @@ export const experience = [
     company: "Independent",
     dates: "Aug 2024 — Present",
     text:
-      "Deliver full-stack web products end to end, from requirements and UI design through database schema, APIs, testing and deployment, alongside my primary employment.",
+      "Deliver full-stack web products end to end, from requirements and UI design through database schema, APIs, testing and deployment, alongside warehouse work.",
     win:
       "Shipped four live products — Scorecast, Feyse Clothing Labels, RentCheck and FeyseFit — with Metheues Clothings and Ohun in development, integrating HubSpot CRM, Stripe, Resend and UK government open-data APIs.",
     tech:
       "Next.js · React · TypeScript · Python · Supabase · PostgreSQL · Stripe · HubSpot · GitHub Actions · Vercel",
-  },
-  {
-    role: "FLT Operative — Reach Truck",
-    company: "B&M Distribution Centre",
-    dates: "Dec 2025 — Present",
-    text:
-      "Operate reach trucks to move, stack, and retrieve palletised goods from high-level racking while completing mandatory equipment and safety inspections.",
-    win:
-      "Promoted from Warehouse Operative, consistently meet daily operational targets, and support colleagues with safe and efficient stock movements.",
-    tech:
-      "Reach Truck · WMS · Barcode Scanners · Inventory Control",
-  },
-  {
-    role: "Warehouse Operative",
-    company: "B&M Distribution Centre",
-    dates: "Aug 2024 — Nov 2025",
-    text:
-      "Picked and packed products accurately for store deliveries using voice-pick technology in a fast-paced distribution environment.",
-    win:
-      "Maintained required productivity and accuracy standards while supporting reliable, time-sensitive store fulfilment.",
-    tech:
-      "Voice Picking · Stock Handling · Order Fulfilment",
   },
   {
     role: "Software Engineering Programme",
@@ -210,17 +149,6 @@ export const experience = [
       "Built projects with JWT authentication and Stripe payments, deployed on AWS Amplify with assets on Amazon S3, and worked in Agile teams on planning, code review and debugging.",
     tech:
       "React · Node.js · Express · MongoDB · JWT · Stripe · AWS",
-  },
-  {
-    role: "Recycling Operative",
-    company: "Sweeep Kuusakoski",
-    dates: "Jan 2024 — Aug 2024",
-    text:
-      "Processed recyclable materials in a high-volume environment while following operational, quality, and workplace safety procedures.",
-    win:
-      "Reduced contamination rates by 10% and exceeded production targets by 12%.",
-    tech:
-      "Quality Control · Safety Procedures · Production Operations",
   },
   {
     role: "Agile Project Manager",
@@ -245,5 +173,8 @@ export const experience = [
       "Team Leadership · Process Improvement · Training · Customer Service",
   },
 ] as const;
+
+export const otherWork =
+  "Alongside freelancing: warehouse and FLT roles at B&M Distribution Centre (2024–present) and Sweeep Kuusakoski (2024), meeting daily operational and safety targets.";
 
 export const process = ["Discover", "Plan", "Design", "Build", "Test", "Deploy", "Improve"] as const;

@@ -34,7 +34,7 @@ export function ProjectCard({ project }: { project: (typeof projects)[number] })
           <div className="card-actions">
             {hasDemo && (
               <a href={project.demo} target="_blank" rel="noopener noreferrer">
-                Live demo <ArrowUpRight size={16} aria-hidden="true" />
+                {project.status.startsWith("In development") ? "Preview" : "Live site"} <ArrowUpRight size={16} aria-hidden="true" />
               </a>
             )}
             {hasSource && (

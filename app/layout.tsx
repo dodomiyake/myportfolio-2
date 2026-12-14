@@ -3,11 +3,11 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.oluwadamilolaajayi.com"),
-  title: { default: "Oluwadamilola Ajayi — Full-Stack Developer", template: "%s — Oluwadamilola Ajayi" },
-  description: "Full-stack developer building thoughtful digital products from interface to infrastructure.",
+  title: { default: "Oluwadamilola Ajayi — Full-Stack Software Developer", template: "%s — Oluwadamilola Ajayi" },
+  description: "Full-stack software developer in Luton, UK, open to junior software engineer roles. React, Next.js, TypeScript, Python and PostgreSQL, with four live products.",
   openGraph: {
-    title: "Oluwadamilola Ajayi — Full-Stack Developer",
-    description: "Thoughtful digital products, built end to end.",
+    title: "Oluwadamilola Ajayi — Full-Stack Software Developer",
+    description: "Open to junior software engineer roles. Production web products built end to end.",
     type: "website",
     url: "https://www.oluwadamilolaajayi.com",
   },

@@ -8,3 +8,10 @@ html[data-reduced-motion=true]{scroll-behavior:auto}
 html[data-reduced-motion=true] *,html[data-reduced-motion=true] *:before,html[data-reduced-motion=true] *:after{animation-duration:.01ms!important;transition-duration:.01ms!important}
 html[data-reduced-motion=true] .canvas-wrap{display:none}
 html[data-reduced-motion=true] .reveal{opacity:1!important;transform:none!important}
+.proof-strip{list-style:none;padding:0;margin:1.6rem 0 0;display:flex;flex-wrap:wrap;gap:.5rem}.proof-strip li{border:1px solid var(--line);border-radius:999px;padding:.45rem .8rem;font-size:.72rem;color:var(--text);background:rgba(7,8,13,.55)}
+.hero-contact{list-style:none;padding:0;margin:1.6rem 0 0;display:flex;flex-wrap:wrap;gap:.25rem 1.4rem}.hero-contact a{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;color:var(--muted);font-size:.8rem}.hero-contact a:hover{color:var(--text)}
+.hero-line{max-width:720px;font-size:clamp(1.05rem,1.5vw,1.35rem);line-height:1.55;color:var(--text)}.hero h1{margin-bottom:1.6rem}
+.intent h3{font-size:1.3rem;margin:0 0 .4rem}.intent p{color:var(--muted);line-height:1.6;margin:0 0 1.6rem}.contact-copy .inline-link{display:inline;margin:0;font-size:inherit}
+.contact-facts{display:grid;grid-template-columns:1fr 1fr;gap:1rem 2rem;margin:0 0 1rem}.contact-facts dt{color:var(--muted);font-size:.6rem;text-transform:uppercase;letter-spacing:.12em}.contact-facts dd{margin:.3rem 0 0;font-size:.85rem;overflow-wrap:anywhere}
+.other-work{color:var(--muted);line-height:1.7;margin:0 0 0 94px;max-width:720px;font-size:.9rem}
+@media(max-width:560px){.other-work{margin-left:0}.contact-facts{grid-template-columns:1fr}}
