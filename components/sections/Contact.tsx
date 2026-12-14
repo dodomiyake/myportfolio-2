@@ -53,16 +53,40 @@ export function Contact() {
     <Section
       id="contact"
       index="07"
-      kicker="Start a project"
-      title="Let’s make something useful."
+      kicker="Get in touch"
+      title="Let’s talk."
       className="contact-section"
     >
       <div className="contact-grid">
         <div className="contact-copy reveal">
-          <p>
-            Have a product to build, a problem to solve, or an ambitious idea? Let’s create something
-            useful.
-          </p>
+          <div className="intent">
+            <h3>Hiring?</h3>
+            <p>
+              I’m open to junior software engineer roles, {portfolio.workPreference}. Email me directly or{" "}
+              <a className="inline-link" href={portfolio.cv} download="Oluwadamilola_Ajayi_CV.pdf">
+                download my CV
+              </a>
+              .
+            </p>
+          </div>
+          <div className="intent">
+            <h3>Building something?</h3>
+            <p>Tell me about your project with the form and I’ll come back to you with next steps.</p>
+          </div>
+          <dl className="contact-facts">
+            <div>
+              <dt>Based in</dt>
+              <dd>{portfolio.location}</dd>
+            </div>
+            <div>
+              <dt>Availability</dt>
+              <dd>{portfolio.workPreference}</dd>
+            </div>
+            <div>
+              <dt>Response</dt>
+              <dd>Usually within two working days</dd>
+            </div>
+          </dl>
           <a href={`mailto:${portfolio.email}`}>
             {portfolio.email} <ArrowUpRight size={17} aria-hidden="true" />
           </a>
@@ -111,7 +135,7 @@ export function Contact() {
               </span>
             </label>
             <label>
-              Project type
+              Enquiry type
               <select
                 {...register("projectType")}
                 defaultValue=""
@@ -121,6 +145,7 @@ export function Contact() {
                 <option value="" disabled>
                   Select one
                 </option>
+                <option>Job opportunity</option>
                 <option>Full-stack web development</option>
                 <option>Frontend development</option>
                 <option>Backend and API development</option>
